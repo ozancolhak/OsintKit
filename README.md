@@ -1,5 +1,12 @@
 # 🔍 OsintKit
+## 🔗 The Recon Pipeline (Companion Tool)
 
+**OsintKit** is Phase 1 of our intelligence pipeline, focused on **expanding the attack surface** (finding subdomains, emails, and leaked code). 
+
+Once you have mapped out your target with OsintKit, take the discovered subdomains and IP addresses and feed them into our companion tool **[ThreatMapper](https://github.com/ozancolhak/ThreatMapper)** for Phase 2: Vulnerability and Threat Assessment (CVEs, Shodan ports, VirusTotal reputation).
+
+*   **Phase 1:** `osintkit.py example.com` ➔ Finds `dev.example.com`
+*   **Phase 2:** `threatmapper.py dev.example.com` ➔ Finds Open Ports & CVEs on that specific subdomain.
 **Open Source Intelligence Framework**  
 One command. Six modules. Full passive reconnaissance on any domain — subdomains, emails, GitHub, Wayback Machine, Google dorks, and technology fingerprinting.
 
